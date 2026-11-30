@@ -9,7 +9,7 @@ Single-file browser prototype: `index.html`. Open locally in Chrome or serve as 
 ## Хөгжүүлэлтийн төлөвлөгөө
 
 - [x] V0.1 — Гарааш, автомашины худалдаа, тоноглол, үйлчилгээ, уралдааны прототип
-- [ ] V0.2 — 2.5D изометр гарааш, объект зөөх, байрлуулах, хадгалах
+- [x] V0.2 — 2.5D изометр гарааш, объект зөөх, байрлуулах, хадгалах (кодын синтакс шалгасан; браузерийн туршилт хүлээгдэж байна)
 - [ ] V0.3 — Машины график болон тоноглолын каталог
 - [ ] V0.4 — Гараашийн өргөтгөл, үйлчилгээ, эдийн засгийн баланс
 - [ ] V0.5 — Уралдааны механик, машин сэргээн засварлах
@@ -20,3 +20,11 @@ Single-file browser prototype: `index.html`. Open locally in Chrome or serve as 
 ## Design principles
 
 Original graphics, code and branding. No copied proprietary game assets. Start with a browser MVP; choose additional frameworks and server infrastructure when needed.
+
+## V0.2 — 2026-11-30
+
+- 6×6 isometric garage grid with drag-and-drop, rotation and collision checking.
+- Purchasable floor/wall styles, tool cabinet, lift, workbench and plant; storage and restore.
+- Existing V0.1 save format retained; garage state added automatically.
+- Garage capacity expands the permitted vehicle count; physical floor expansion remains future work.
+- JavaScript parsed successfully. Browser and touch interaction testing pending.
