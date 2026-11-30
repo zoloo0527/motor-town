@@ -37,3 +37,11 @@ Original graphics, code and branding. No copied proprietary game assets. Start w
 - Added pickup, classic muscle car and microvan. Legacy car IDs, currency, XP, performance levels and garage save key retained; old wheels/body levels map to visual options on first use.
 - JavaScript syntax, all model/part combinations (SVG numeric output) and legacy HP migration smoke-tested. Full browser/UI and mobile testing still pending.
 - Parts are visual only; performance remains controlled by the existing upgrade levels. Artwork is original stylized SVG, not full 3D meshes.
+
+## V0.3.1 — 2026-12-01
+
+- Replaced angular procedural vehicle art with original rounded chibi SVG sprites, paint gradients, larger wheels, detailed lights, grille and windshield geometry; brightened garage and UI.
+- 20 vehicle models named after real cars commonly encountered in Mongolia or selected for tuning interest; model prices and HP are fictional game balance values. Existing eight vehicle IDs retained so existing saves load; those vehicles are reinterpreted as new named models.
+- Visual tuning works through SVG layers. The two orientations are mirrored front-quarter sprites, not true 3D rotation. Individual model fidelity and browser interaction still require visual review.
+- JS syntax and 1,040 sprite-generation combinations tested for invalid numeric/undefined output. Legacy power and part migration tested; not a browser visual test.
+- Personal-use intent noted; the repository and GitHub Pages remain public until the owner changes the hosting/visibility. Do not add proprietary Car Town assets.
